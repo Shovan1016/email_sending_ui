@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(npm list:*)",
+      "mcp__claude_ai_Context7__resolve-library-id",
+      "mcp__claude_ai_Context7__query-docs",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npx @tanstack/router-plugin generate --routesDirectory=./src/routes --generatedRouteTree=./src/routeTree.gen.ts)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}

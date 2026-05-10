@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/*
+  Design System Tokens
+  These extend / override shadcn's CSS variable block.
+  Dark mode is enforced globally — html.dark is set on mount.
+*/
+:root {
+  --background: oklch(0.11 0.004 285.75);   /* zinc-950 */
+  --foreground: oklch(0.985 0.002 247.84);  /* zinc-50  */
+
+  --surface:        oklch(0.21 0.006 285.75);  /* zinc-900 */
+  --surface-raised: oklch(0.27 0.006 285.75);  /* zinc-800 */
+
+  --primary:   oklch(0.55 0.22 290);   /* violet-600 #7c3aed */
+  --secondary: oklch(0.66 0.15 195);   /* teal-500   #14b8a6 */
+
+  --muted-foreground: oklch(0.55 0.006 285.75);  /* zinc-400 */
+  --border:           oklch(0.27 0.006 285.75);  /* zinc-800 */
+
+  --radius: 0.5rem;
+}
+
+/* Smooth scrolling + font rendering */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: oklch(0.11 0.004 285.75); /* zinc-950 */
+  color: oklch(0.985 0.002 247.84);           /* zinc-50  */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Focus ring — violet accent */
+*:focus-visible {
+  outline: 2px solid oklch(0.55 0.22 290);
+  outline-offset: 2px;
+}
